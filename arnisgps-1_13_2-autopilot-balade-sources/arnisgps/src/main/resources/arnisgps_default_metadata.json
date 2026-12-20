@@ -1,0 +1,194 @@
+{
+  "minMcX": 0,
+  "maxMcX": 125780,
+  "minMcZ": 0,
+  "maxMcZ": 83268,
+  "minGeoLat": 45.519338394063496,
+  "maxGeoLat": 46.268189545732,
+  "minGeoLon": 4.684982299804688,
+  "maxGeoLon": 6.310272216796875,
+  "projection": "local",
+  "scale": 1.0,
+  "roam": {
+    "lat": 45.764,
+    "lon": 4.8357,
+    "radiusKm": 25
+  },
+  "landmarks": [
+    {
+      "name": "Basilique Notre-Dame de Fourvière",
+      "city": "Lyon",
+      "lat": 45.7623,
+      "lon": 4.8227,
+      "radius": 120
+    },
+    {
+      "name": "Théâtre antique de Fourvière",
+      "city": "Lyon",
+      "lat": 45.7597,
+      "lon": 4.8199,
+      "radius": 100
+    },
+    {
+      "name": "Place Bellecour",
+      "city": "Lyon",
+      "lat": 45.7578,
+      "lon": 4.832,
+      "radius": 130
+    },
+    {
+      "name": "Cathédrale Saint-Jean",
+      "city": "Lyon",
+      "lat": 45.7603,
+      "lon": 4.8272,
+      "radius": 100
+    },
+    {
+      "name": "Place des Terreaux",
+      "city": "Lyon",
+      "lat": 45.7677,
+      "lon": 4.8346,
+      "radius": 110
+    },
+    {
+      "name": "Tour Part-Dieu (le Crayon)",
+      "city": "Lyon",
+      "lat": 45.7606,
+      "lon": 4.8553,
+      "radius": 120
+    },
+    {
+      "name": "Parc de la Tête d'Or",
+      "city": "Lyon",
+      "lat": 45.7787,
+      "lon": 4.8555,
+      "radius": 450
+    },
+    {
+      "name": "Musée des Confluences",
+      "city": "Lyon",
+      "lat": 45.7326,
+      "lon": 4.818,
+      "radius": 150
+    },
+    {
+      "name": "Amphithéâtre des Trois Gaules",
+      "city": "Lyon",
+      "lat": 45.7721,
+      "lon": 4.8318,
+      "radius": 100
+    },
+    {
+      "name": "Basilique Saint-Martin d'Ainay",
+      "city": "Lyon",
+      "lat": 45.7517,
+      "lon": 4.8285,
+      "radius": 100
+    },
+    {
+      "name": "Gare de Perrache",
+      "city": "Lyon",
+      "lat": 45.749,
+      "lon": 4.826,
+      "radius": 120
+    },
+    {
+      "name": "Cité internationale",
+      "city": "Lyon",
+      "lat": 45.785,
+      "lon": 4.8545,
+      "radius": 200
+    },
+    {
+      "name": "Institut Lumière",
+      "city": "Lyon",
+      "lat": 45.7447,
+      "lon": 4.8697,
+      "radius": 100
+    },
+    {
+      "name": "Stade de Gerland",
+      "city": "Lyon",
+      "lat": 45.7236,
+      "lon": 4.8321,
+      "radius": 200
+    },
+    {
+      "name": "Aéroport Lyon-Saint-Exupéry",
+      "city": "Lyon",
+      "lat": 45.7256,
+      "lon": 5.0811,
+      "radius": 600
+    },
+    {
+      "name": "Grand Parc de Miribel-Jonage",
+      "city": "Lyon",
+      "lat": 45.805,
+      "lon": 4.95,
+      "radius": 900
+    },
+    {
+      "name": "Groupama Stadium",
+      "city": "Décines-Charpieu",
+      "lat": 45.7653,
+      "lon": 4.9822,
+      "radius": 250
+    },
+    {
+      "name": "Les Gratte-Ciel",
+      "city": "Villeurbanne",
+      "lat": 45.7696,
+      "lon": 4.8795,
+      "radius": 150
+    },
+    {
+      "name": "Centre historique",
+      "city": "Villefranche-sur-Saône",
+      "lat": 45.9857,
+      "lon": 4.7191,
+      "radius": 250
+    },
+    {
+      "name": "Cité médiévale de Pérouges",
+      "city": "Pérouges",
+      "lat": 45.9068,
+      "lon": 5.1795,
+      "radius": 200
+    },
+    {
+      "name": "Monastère royal de Brou",
+      "city": "Bourg-en-Bresse",
+      "lat": 46.1957,
+      "lon": 5.2431,
+      "radius": 150
+    },
+    {
+      "name": "Château des ducs de Savoie",
+      "city": "Chambéry",
+      "lat": 45.5668,
+      "lon": 5.9185,
+      "radius": 150
+    },
+    {
+      "name": "Palais de l'Île",
+      "city": "Annecy",
+      "lat": 45.899,
+      "lon": 6.1274,
+      "radius": 120
+    },
+    {
+      "name": "Jet d'eau",
+      "city": "Genève",
+      "lat": 46.2073,
+      "lon": 6.156,
+      "radius": 200
+    },
+    {
+      "name": "Cathédrale Saint-Pierre",
+      "city": "Genève",
+      "lat": 46.2005,
+      "lon": 6.148,
+      "radius": 100
+    }
+  ]
+}
